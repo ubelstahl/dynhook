@@ -1,5 +1,5 @@
 /*!
-    DynHook, x86 Relocation Hooking Library for Unix &
+    DynHook, x86 Dynamic Relocation Hooking Library for Unix &
     Unix-Like Operating Systems. Open-Source & Public Domain.
 
     2026 ubelstahl.
